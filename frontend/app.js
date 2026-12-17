@@ -2,6 +2,7 @@ const API_URL = 'http://localhost:3000/api/products';
 const form = document.getElementById('productForm');
 const productList = document.getElementById('productList');
 const submitButton = form.querySelector('button');
+
 let editingId = null;
 
 function escapeHtml(value) {
