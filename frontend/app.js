@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api/products';
+const API_URL = '/api/products';
 const form = document.getElementById('productForm');
 const productList = document.getElementById('productList');
 const submitButton = form.querySelector('button');
@@ -52,6 +52,11 @@ form.addEventListener('submit', async (event) => {
         quantity: Number(document.getElementById('quantity').value) || 0,
         image: document.getElementById('image').value.trim()
     };
+
+    if (!product.name || !Number.isFinite(product.price)) {
+        alert('Please enter a product name and valid price');
+        return;
+    }
 
     const response = await fetch(
         editingId ? `${API_URL}/${editingId}` : API_URL,
