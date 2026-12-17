@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f8;
+    padding: 20px;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 1060px;
+    width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 45px 30px;
+    border-radius: 12px;
+    min-height: 85vh;
+}
+
+h1 {
+    color: #293e5e;
+    font-size: 32px;
+    margin-bottom: 22px;
+}
+
+h2 {
+    color: #293e5e;
+    font-size: 24px;
+    margin: 30px 0 20px;
+}
+
+.product-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1;
+    min-width: 130px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+}
+
+.add-btn,
+.edit-btn {
+    background: #2864df;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #293e5e;
+    color: white;
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+td img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        padding: 25px 15px;
+        overflow-x: auto;
+    }
+
+    .product-form {
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
